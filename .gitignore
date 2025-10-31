@@ -1,0 +1,16 @@
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Large data and model files
+# These are often too large for a standard Git repo and can be regenerated.
+*.csv
+*.pkl
+
+# IDE/Editor specific files
+.vscode/
+.idea/

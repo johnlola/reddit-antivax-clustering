@@ -1,0 +1,8 @@
+pandas
+numpy
+scikit-learn
+nltk
+matplotlib
+wordcloud
+scikit-multilearn
+streamlit
